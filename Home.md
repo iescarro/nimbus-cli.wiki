@@ -1,4 +1,4 @@
-# Nimbus CLI - Database Migration Toolkit
+# 🌩️ Nimbus CLI - Database Migration Toolkit
 
 A powerful command-line tool for seamless database migrations between environments using SSH.
 
