@@ -1,6 +1,6 @@
-# 🌩️ Nimbus CLI - Database Migration Toolkit
+# 🌩️ Nimbus CLI
 
-A powerful command-line tool for seamless database migrations between environments using SSH.
+A lightweight command-line tool to manage user accounts and domain directories on a Linux server.
 
 ## ✨ Features
 * Secure SSH tunneling for encrypted database transfers
