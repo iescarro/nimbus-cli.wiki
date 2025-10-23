@@ -89,6 +89,12 @@ sudo apache2ctl configtest
 
 Look for Syntax OK
 
+Site enablement 
+
+```
+sudo a2ensite yourdomain.conf && sudo a2ensite yourdomain.com-le-ssl.conf
+```
+
 Reload Apache after every change:
 
 ```
