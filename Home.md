@@ -56,7 +56,10 @@ environments:
 ### Database Migration
 
 ```bash
-nimbus db:migrate app1:your-db app2:your-db
+nimbus db:migrate from_app:from_db to_app:to_db
+
+nimbus db:backup
+nimbus db:restore
 ```
 
 ### Process Flow:
